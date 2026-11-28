@@ -5,3 +5,9 @@
 @media(min-width:601px){.hero-bottom{margin-top:100px}}
 @media(max-width:600px){h1{font-size:clamp(68px,22vw,100px);letter-spacing:-.075em;margin-bottom:260px}.portrait-wrap{top:255px;width:45%}.asterisk{font-size:40px;margin-left:8px}}
 .asterisk{font-family:Arial,sans-serif;font-variant-emoji:text}
+
+.accessory-project .project-visual { background: #fff; }
+.accessory-project .project-visual > img { object-fit: contain; }
+#gallery-body figure { margin: 0; }
+#gallery-body figure img { display: block; width: 100%; height: auto; }
+#gallery-body figcaption { padding: .75rem 0 1rem; line-height: 1.5; }
